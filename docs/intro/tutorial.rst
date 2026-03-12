@@ -53,6 +53,13 @@ directory where you'd like to store your code and run::
 
     scrapy startproject tutorial
 
+.. note::
+
+    If you get an error like ``'scrapy' is not recognized as an internal or
+    external command`` on Windows, try running ``python -m scrapy startproject
+    tutorial`` instead. You can use ``python -m scrapy`` as a replacement for
+    ``scrapy`` in all examples throughout this tutorial.
+
 This will create a ``tutorial`` directory with the following contents::
 
     tutorial/
